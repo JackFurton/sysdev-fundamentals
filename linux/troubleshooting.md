@@ -110,6 +110,36 @@ Default approach:
 - Kerberos and distributed locks also break on skew.
 </details>
 
+### 11. A bare-metal server won't boot, the disk looks like it's dying, and there's no SSH
+
+Go as low as possible. What can still reach the box when the OS can't?
+
+<details><summary>Hints</summary>
+
+- **Out-of-band management.** Most servers have a BMC (baseboard management
+  controller): a small separate computer on the motherboard, usually an ARM
+  SoC, with its own NIC and power. It runs whether the host OS is up or not.
+  Vendor names: iDRAC (Dell), iLO (HPE), XClarity/IMM (Lenovo), generic IPMI.
+  Modern API is Redfish.
+- From the BMC: power cycle (`ipmitool chassis power cycle`), read hardware
+  logs (`ipmitool sel list`), check sensors, and get a console with
+  **serial-over-LAN** (`ipmitool sol activate`) or the remote KVM.
+- **Serial console** is the lowest common denominator: kernel booted with
+  `console=ttyS0,115200` talks to a UART that works on basically every OS.
+  Cloud equivalents: EC2 serial console, GCP serial port, Azure serial console.
+- Mount a rescue ISO through the BMC's **virtual media** and boot it.
+- Without a rescue image: interrupt GRUB, boot single-user / `systemd.unit=rescue.target`,
+  or `init=/bin/bash` as a last resort; land in the initramfs emergency shell.
+- Then the disk itself: `dmesg` for I/O errors, `smartctl -a`, mount read-only,
+  `fsck` only on an unmounted filesystem, `ddrescue` to image a failing disk
+  before trying anything that writes. Check `mdadm --detail` or the RAID
+  controller if it's mirrored.
+- Cloud version: stop the instance, detach the boot volume, attach it to a
+  rescue instance, fix or copy off, reattach.
+- Fleet version: is this one box or many? Should it just be drained and
+  replaced instead of repaired?
+</details>
+
 ---
 
 Add new scenarios below as I hit them for real (scrubbed of anything work-specific).

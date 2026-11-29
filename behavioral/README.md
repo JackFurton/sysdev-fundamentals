@@ -24,7 +24,8 @@ Aim for 8 to 10 strong stories that each map to several of these.
 - [ ] A failure or mistake and what changed afterwards
 - [ ] Delivered under a tight deadline; what I cut and why
 - [ ] Made a decision with incomplete data
-- [ ] Simplified or automated something that saved real time
+- [ ] Simplified or automated something annoying that saved real time (very
+      common opener; have the before/after numbers ready)
 - [ ] Put the customer's need ahead of the easy path
 - [ ] Raised the bar: improved a process, review, or standard
 - [ ] Learned something unfamiliar quickly

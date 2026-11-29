@@ -1,0 +1,12 @@
+2026-03-12T10:15:30Z INFO  service started version=1.4.2
+2026-03-12T10:15:31Z INFO  user=errorbot logged in
+2026-03-12T10:15:35Z WARN  slow query took=1200ms
+2026-03-12T10:15:40Z ERROR failed to fetch manifest: connection refused
+2026-03-12T10:15:41Z INFO  retrying in 2s
+2026-03-12T10:15:43Z error upstream returned 503
+2026-03-12T10:15:50Z INFO  0 errors in last health check
+2026-03-12T10:16:02Z FATAL disk write failed: no space left on device
+Traceback (most recent call last):
+  File "sync.py", line 88, in write_chunk
+OSError: [Errno 28] No space left on device
+2026-03-12T10:16:05Z INFO  shutting down

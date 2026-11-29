@@ -59,6 +59,17 @@ Fluency first, then troubleshooting. Scenario drills are in
 ### Boot and packages
 - [ ] Boot sequence: firmware, bootloader, kernel, initramfs, PID 1, targets
 - [ ] `apt`/`dnf`, where packages put files, `rpm -qf`/`dpkg -S`
+- [ ] Rescue paths: GRUB edit, rescue/emergency targets, initramfs shell, `init=/bin/bash`
+- [ ] Serial console (`console=ttyS0`) and why it works when nothing else does
+- [ ] Out-of-band management: BMC, IPMI (`ipmitool`), Redfish, serial-over-LAN, virtual media
+
+### Fleet OS choices
+- [ ] Immutable/atomic OSes and why fleets like them: NixOS, Fedora CoreOS,
+      Flatcar, Bottlerocket, Ubuntu Core
+- [ ] A/B partition updates and automatic rollback
+- [ ] Hardened general-purpose distros (RHEL/Rocky with STIG/CIS baselines)
+- [ ] Embedded builds (Yocto/Buildroot) vs a general-purpose distro
+- [ ] Nix basics: the store, derivations, generations, `nix copy` for offline transfer
 
 ## Resources
 

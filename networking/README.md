@@ -1,7 +1,7 @@
 # Networking
 
-Notes go here, one file per topic. Drills in [subnetting.md](subnetting.md),
-hands-on in [labs](labs/).
+Notes go here, one file per topic. Drills in [subnetting.md](subnetting.md)
+and [troubleshooting.md](troubleshooting.md), hands-on in [labs](labs/).
 
 ## Checklist
 

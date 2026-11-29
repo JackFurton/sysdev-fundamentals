@@ -1,7 +1,7 @@
 # System design
 
 Building blocks first, then written designs in [designs](designs/) using the
-[template](designs/_template.md).
+[template](designs/_template.md). Longer prompts with hints are in [prompts](prompts/).
 
 ## Framework (~45 min, timeboxed)
 
@@ -78,6 +78,7 @@ Infrastructure and systems flavoured:
 - [ ] Object storage service
 - [ ] DNS service
 - [ ] Telemetry ingestion from intermittently connected edge devices
+- [ ] [Package distribution over a relay chain](prompts/relay-chain-updates.md)
 
 ## Resources
 

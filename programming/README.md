@@ -16,6 +16,7 @@ completion turned off.
 - [ ] retry_backoff.py: exponential backoff with jitter
 - [ ] rate_limiter.py: token bucket
 - [ ] parallel_checks.py: concurrent health checks with timeouts
+- [ ] error_scraper.py: pull errors out of an app log, incrementally (do the Bash version too)
 
 Ideas for more: a `tail -f` follower that survives log rotation, a CSV-to-JSON
 converter that streams instead of loading everything, a CLI with `argparse`
