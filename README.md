@@ -21,8 +21,8 @@ mine, because the point is to be able to do it with nothing but a blank file.
 | [system-design](system-design/) | A framework, building blocks, and written designs |
 | [behavioral](behavioral/) | Story framework and competency list (actual stories stay in `private/`) |
 
-[ROADMAP.md](ROADMAP.md) has the order to work through it. [LOG.md](LOG.md) is the
-study log.
+[ROADMAP.md](ROADMAP.md) has the order to work through it, [PLAN.md](PLAN.md)
+puts it on a calendar, and [LOG.md](LOG.md) is the study log.
 
 ## Using it
 
