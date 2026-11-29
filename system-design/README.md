@@ -56,6 +56,16 @@ failure modes, and safe deployment.
 - [ ] Capacity planning and load testing
 - [ ] Graceful degradation and static stability
 
+## Object-oriented design
+
+Some loops have a separate round for this: design the classes and interfaces
+for one component, then code part of it. Practice in Python.
+
+- [ ] Identify entities, responsibilities, and the public interface before any code
+- [ ] Composition over inheritance; when an interface/ABC earns its place
+- [ ] Prompts: LRU cache, parking lot, rate limiter class, job scheduler API,
+      file system (dirs, files, `ls`, `mkdir`), elevator, in-memory key-value store with TTL
+
 ## Prompts to work through
 
 General:
