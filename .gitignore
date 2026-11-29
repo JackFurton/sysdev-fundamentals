@@ -1,0 +1,18 @@
+# Personal notes, stories, goals. Never committed.
+private/*
+!private/README.md
+
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+
+os-internals/labs/minishell/minishell
+*.o
+a.out
+
+linux/labs/access.log
+
+.DS_Store
+.vscode/
+.idea/
