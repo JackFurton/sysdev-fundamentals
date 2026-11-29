@@ -26,6 +26,8 @@ block.
 - [ ] From scratch: dynamic_array, linked_list, hash_map.
 - [ ] Systems: [Linux troubleshooting drills](linux/troubleshooting.md) 1 to 11, out loud.
 - [ ] First coding mock in week 3 of the block.
+- [ ] Design, light: one 30-min talk-through every other week from the
+      [prompt list](system-design/README.md), infra-flavoured ones first.
 - [ ] Gate: tree and linked list mediums with at most one hint.
 
 ## Block 3: Jan 25 to Feb 21
@@ -34,6 +36,8 @@ block.
 - [ ] From scratch: min_heap, lru_cache, trie, graphs.
 - [ ] Systems: networking checklist, [VPC drills](networking/troubleshooting.md),
       "type a URL" talk-through.
+- [ ] Design, light: keep the every-other-week talk-through; first full
+      written design with the template.
 - [ ] Gate: about half of mediums solo in 30 min; one clean troubleshooting mock.
 
 ## Block 4: Feb 22 to Mar 21
