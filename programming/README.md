@@ -43,6 +43,15 @@ Can write each of these from memory, no docs:
 - [ ] Arrays, loops over files safely (spaces in names), `while read -r`
 - [ ] `trap` for cleanup on exit
 
+### C++ (for the cost labs)
+- [ ] RAII, references vs pointers, `const`
+- [ ] `std::vector`, `std::array`, `std::unordered_map`, `std::map`, iterators
+- [ ] Value vs reference semantics, copies vs moves
+- [ ] `unique_ptr`, `shared_ptr`, and when neither is needed
+- [ ] Templates and lambdas at a basic level
+- [ ] `std::thread`, `std::atomic`, `std::mutex`
+- [ ] Compile flags: `-O2`, `-g`, `-fsanitize=address,undefined`
+
 ### Go (later)
 - [ ] Modules, packages, error handling idiom
 - [ ] Slices vs arrays, maps, structs, interfaces
@@ -53,4 +62,5 @@ Can write each of these from memory, no docs:
 
 - *Fluent Python* (Ramalho) for depth
 - *Effective Go* and *Learn Go with Tests*
+- *A Tour of C++* (Stroustrup) for modern C++ quickly
 - Exercism tracks for Python, Bash, and Go

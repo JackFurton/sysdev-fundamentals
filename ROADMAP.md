@@ -36,6 +36,10 @@ Dates are deliberately left out. Move on when the checkpoint passes.
 - [ ] **Networking.** TCP, DNS, HTTP, TLS, subnetting drills, socket labs.
       Checkpoint: "what happens when you type a URL" for 15 minutes, down to
       packets, without hand-waving any layer.
+- [ ] **What things cost.** Read Agner Fog's C++ optimization guide alongside the
+      [cost labs](computer-fundamentals/labs/). Comes after DSA complexity is solid.
+      Checkpoint: predict the speedup for 3 labs before running them, and be
+      within 2x.
 - [ ] **DSA from scratch, part 2:** min-heap, LRU cache, trie, graph traversals.
 
 ## Phase 3: design and integration (roughly months 8 to 12)

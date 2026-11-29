@@ -12,7 +12,7 @@ mine, because the point is to be able to do it with nothing but a blank file.
 
 | Area | What lives there |
 |------|------------------|
-| [computer-fundamentals](computer-fundamentals/) | Binary, CPU, caches, memory hierarchy, how code becomes a running program |
+| [computer-fundamentals](computer-fundamentals/) | Binary, CPU, caches, memory hierarchy, what things cost, C++ labs |
 | [linux](linux/) | Command fluency, troubleshooting drills, log-parsing labs |
 | [os-internals](os-internals/) | Processes, scheduling, virtual memory, filesystems, syscalls, a mini shell in C |
 | [networking](networking/) | TCP/IP, DNS, HTTP, TLS, subnetting drills, socket labs |
@@ -32,9 +32,10 @@ make test-dsa      # just one area
 make new NAME=group_anagrams PATTERN=hashing   # scaffold a new DSA problem
 make log           # generate linux/labs/access.log for the parsing drills
 make minishell     # build the C shell lab
+make perf LAB=01_traversal   # build and run a C++ cost lab
 ```
 
-Python 3.10+ and a C compiler. No third-party packages; the test runner is
+Python 3.10+ and a C/C++ compiler. No third-party packages; the test runner is
 `scripts/run_tests.py` so nothing needs installing.
 
 Each topic README has a checklist. Tick a box when I can explain the thing out
